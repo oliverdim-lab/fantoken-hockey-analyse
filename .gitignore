@@ -1,0 +1,11 @@
+# Geheime Schlüssel & lokale Konfigurationen ignorieren
+firebase-key.json
+*firebase-adminsdk*.json
+.streamlit/secrets.toml
+.env
+
+# Python-Cache & virtuelle Umgebungen
+__pycache__/
+*.pyc
+venv/
+.venv/
