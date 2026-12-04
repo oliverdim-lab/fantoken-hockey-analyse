@@ -1,3 +1,4 @@
 streamlit
-matplotlib
+firebase-admin
 pandas
+matplotlib
