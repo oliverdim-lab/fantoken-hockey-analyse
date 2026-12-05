@@ -104,9 +104,12 @@ with st.sidebar:
     st.divider()
     st.caption("📲 **Link für Spieler & Fans (Nur Lesen):**")
     spieler_link = (
-        f"https://streamlit.app{token}&mode=view"
+        f"https://fantoken-hockey-analyse.streamlit.app/?token={token}&mode=view"
     )
     st.code(spieler_link, language=None)
+    st.link_button(
+         "📤 Per WhatsApp teilen", f"https://wa.me/?text={spieler_link.replace('&', '%26')}",
+     )
 
 
 
