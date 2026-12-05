@@ -157,8 +157,8 @@ gewaehlte_id = st.sidebar.selectbox(
 spiel = spielplan[gewaehlte_id]
 heim = spiel.get("heimTeam", "Heim")
 gast = spiel.get("gastTeam", "Gast")
-tore_heim = spiel.get("ergebnis_heim", "-")
-tore_gast = spiel.get("ergebnis_gast", "-")
+tore_heim = spiel.get("toreHeim", spiel.get("ergebnis_heim", "-"))
+tore_gast = spiel.get("toreGast", spiel.get("ergebnis_gast", "-"))
 datum = spiel.get("spielzeit", "")[:10]
 
 st.subheader(f"{heim}  {tore_heim} : {tore_gast}  {gast}")
