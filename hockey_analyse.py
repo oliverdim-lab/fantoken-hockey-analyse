@@ -114,7 +114,7 @@ with st.sidebar:
 
 
 # 7. Spielplan des Vereins laden (fällt auf globalen Spielplan zurück, falls vereinsintern leer)
-spielplan_roh = db.reference("spielplan").get() or verein_daten.get("spielplan")
+spielplan_roh = verein_daten.get("spielplan") or db.reference("spielplan").get()
 
 if not spielplan_roh:
   st.error("Keine Spiele unter 'spielplan' in Firebase gefunden.")
